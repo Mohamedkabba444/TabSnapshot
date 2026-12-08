@@ -8,7 +8,7 @@
 ![Version](https://img.shields.io/badge/Version-1.0.0-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat-square)
 
-[Overview](#-overview) · [Features](#-features) · [Architecture](#-architecture) · [Data Model](#-data-model) · [Getting Started](#-getting-started) · [Keyboard Shortcuts](#-keyboard-shortcuts) · [Security & Privacy](#-security--privacy) · [License](#-license)
+[Overview](#-overview) · [Screenshots](#-screenshots) · [Features](#-features) · [Architecture](#-architecture) · [Data Model](#-data-model) · [Getting Started](#-getting-started) · [Keyboard Shortcuts](#-keyboard-shortcuts) · [Security & Privacy](#-security--privacy) · [License](#-license)
 
 ---
 
@@ -22,6 +22,23 @@ Knowledge workers, students, and engineers don't think in tabs — they think in
 TabSnapshot introduces a **"digital moving box"** metaphor. Capture your current open tabs under a named project (e.g. `"AWS Backend Debugging"` or `"Math 434 — Linear Algebra"`), safely close them to reclaim your workspace, and restore the entire environment in one click whenever you need to return.
 
 Everything is stored **locally on your device**. No accounts. No servers. No telemetry.
+
+---
+
+## 🖼️ Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/popup-saved-snapshots.png" alt="TabSnapshot popup with three saved snapshots: AWS Backend Debugging, Math 434 Linear Algebra and Marketing Q4 Planning, showing colour tags, site icons, URL previews and notes" width="360">
+      <br><sub><b>Saved snapshots</b>: colour tags, site icons, URL previews and notes</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/popup-empty-state.png" alt="TabSnapshot popup before any snapshots are saved, showing the snapshot buttons, an optional label field and a No Snapshots Yet message" width="360">
+      <br><sub><b>First run</b>: label a workspace and take your first snapshot</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
